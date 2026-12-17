@@ -1,0 +1,57 @@
+{
+  "file_name": "gazette_010896.pdf",
+  "num_pages": 4,
+  "total_token_count": 11485,
+  "total_chunks": 84,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1508,
+        2332
+      ],
+      "token_count": 2053,
+      "num_chunks": 30,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1451,
+        2351
+      ],
+      "token_count": 3159,
+      "num_chunks": 21,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1524,
+        2361
+      ],
+      "token_count": 3321,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1444,
+        2331
+      ],
+      "token_count": 2952,
+      "num_chunks": 19,
+      "num_images": 0
+    }
+  ]
+}

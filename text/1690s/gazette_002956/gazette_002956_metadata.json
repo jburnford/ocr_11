@@ -1,0 +1,33 @@
+{
+  "file_name": "gazette_002956.pdf",
+  "num_pages": 2,
+  "total_token_count": 5836,
+  "total_chunks": 40,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1664,
+        2365
+      ],
+      "token_count": 1717,
+      "num_chunks": 12,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1448,
+        2373
+      ],
+      "token_count": 4119,
+      "num_chunks": 28,
+      "num_images": 0
+    }
+  ]
+}

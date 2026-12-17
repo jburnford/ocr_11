@@ -1,0 +1,153 @@
+{
+  "file_name": "gazette_015052.pdf",
+  "num_pages": 12,
+  "total_token_count": 35884,
+  "total_chunks": 272,
+  "total_images": 4,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1463,
+        2423
+      ],
+      "token_count": 1694,
+      "num_chunks": 21,
+      "num_images": 1
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1462,
+        2422
+      ],
+      "token_count": 2564,
+      "num_chunks": 29,
+      "num_images": 1
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1469,
+        2426
+      ],
+      "token_count": 3943,
+      "num_chunks": 73,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1462,
+        2422
+      ],
+      "token_count": 2220,
+      "num_chunks": 20,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1465,
+        2424
+      ],
+      "token_count": 3013,
+      "num_chunks": 41,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1482,
+        2434
+      ],
+      "token_count": 5910,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1473,
+        2428
+      ],
+      "token_count": 7946,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1464,
+        2423
+      ],
+      "token_count": 2627,
+      "num_chunks": 28,
+      "num_images": 1
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1469,
+        2426
+      ],
+      "token_count": 2869,
+      "num_chunks": 18,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1459,
+        2420
+      ],
+      "token_count": 2561,
+      "num_chunks": 14,
+      "num_images": 1
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1490,
+        2436
+      ],
+      "token_count": 508,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1474,
+        2427
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "file_name": "gazette_007065.pdf",
+  "num_pages": 2,
+  "total_token_count": 6036,
+  "total_chunks": 79,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1286,
+        2169
+      ],
+      "token_count": 3226,
+      "num_chunks": 60,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1282,
+        2169
+      ],
+      "token_count": 2810,
+      "num_chunks": 19,
+      "num_images": 0
+    }
+  ]
+}

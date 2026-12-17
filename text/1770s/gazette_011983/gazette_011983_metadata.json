@@ -1,0 +1,57 @@
+{
+  "file_name": "gazette_011983.pdf",
+  "num_pages": 4,
+  "total_token_count": 12883,
+  "total_chunks": 139,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1414,
+        2309
+      ],
+      "token_count": 2644,
+      "num_chunks": 31,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1425,
+        2316
+      ],
+      "token_count": 3615,
+      "num_chunks": 57,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1429,
+        2320
+      ],
+      "token_count": 3346,
+      "num_chunks": 31,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1409,
+        2307
+      ],
+      "token_count": 3278,
+      "num_chunks": 20,
+      "num_images": 0
+    }
+  ]
+}

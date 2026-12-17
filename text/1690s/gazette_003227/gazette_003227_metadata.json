@@ -1,0 +1,33 @@
+{
+  "file_name": "gazette_003227.pdf",
+  "num_pages": 2,
+  "total_token_count": 5320,
+  "total_chunks": 42,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1513,
+        2305
+      ],
+      "token_count": 2303,
+      "num_chunks": 16,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1437,
+        2288
+      ],
+      "token_count": 3017,
+      "num_chunks": 26,
+      "num_images": 0
+    }
+  ]
+}

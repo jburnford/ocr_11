@@ -1,0 +1,33 @@
+{
+  "file_name": "gazette_001993.pdf",
+  "num_pages": 2,
+  "total_token_count": 4233,
+  "total_chunks": 23,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1178,
+        2062
+      ],
+      "token_count": 1909,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1174,
+        2066
+      ],
+      "token_count": 2324,
+      "num_chunks": 13,
+      "num_images": 0
+    }
+  ]
+}

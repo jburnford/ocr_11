@@ -1,0 +1,33 @@
+{
+  "file_name": "gazette_004440.pdf",
+  "num_pages": 2,
+  "total_token_count": 6592,
+  "total_chunks": 35,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1495,
+        2160
+      ],
+      "token_count": 3153,
+      "num_chunks": 13,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1430,
+        2160
+      ],
+      "token_count": 3439,
+      "num_chunks": 22,
+      "num_images": 0
+    }
+  ]
+}
