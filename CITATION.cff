@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Text licensed under the Open Government Licence v3.0. Contains public sector information from The Gazette (thegazette.co.uk). Cite notices by issue and date, and this release by its DOI."
+title: "OCR 11: The London Gazette, 1665–1960"
+type: dataset
+version: "1.0.0"
+authors:
+  - family-names: Clifford
+    given-names: Jim
+    affiliation: "HGIS Lab, University of Saskatchewan"
+repository-code: "https://github.com/jburnford/ocr_11"
+url: "https://jimclifford.ca/ocr/"
+license: OGL-UK-3.0
+keywords:
+  - OCR
+  - historical sources
+  - London Gazette
+  - British state
+  - vlm-llm-transcription
